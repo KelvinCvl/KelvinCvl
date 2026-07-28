@@ -2,10 +2,6 @@
 
 👋 Hey, I'm Kelvin, a Junior Developer based in France.
 
-🎓 **Education**: Currently sharpening my skills at **Sup de Vinci** (Paris La Défense).
-
-💼 **Professional**: Developing real-world solutions at **AtonTechnology** as part of my apprenticeship.
-
 ---
 
 ### 🌐 Socials:
